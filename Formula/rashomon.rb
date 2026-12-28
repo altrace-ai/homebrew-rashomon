@@ -3,28 +3,28 @@
 class Rashomon < Formula
   desc "Records what a coding agent ran and checks its claims against the record"
   homepage "https://github.com/altrace-ai/rashomon"
-  version "1.3.0"
+  version "2.0.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/altrace-ai/rashomon/releases/download/v1.3.0/rashomon_1.3.0_darwin_arm64.tar.gz"
-      sha256 "55310cef9dfa78b718dec1122b9642824d7ff1b6662ef8bd5da13c142ff796c6"
+      url "https://github.com/altrace-ai/rashomon/releases/download/v2.0.0/rashomon_2.0.0_darwin_arm64.tar.gz"
+      sha256 "5438479b6e3fbaef2dd492f56efd8d0c792b9811ee4dc248456e5902ad5f139d"
     end
     on_intel do
-      url "https://github.com/altrace-ai/rashomon/releases/download/v1.3.0/rashomon_1.3.0_darwin_amd64.tar.gz"
-      sha256 "b50c14c1abdeffa0496c40bbd49fb5a77c747d6b102488dab0403885b9f27599"
+      url "https://github.com/altrace-ai/rashomon/releases/download/v2.0.0/rashomon_2.0.0_darwin_amd64.tar.gz"
+      sha256 "333465fccda08b3c452ea445fd90b7f5539c2b5704e5cf7ba042798bad5a4946"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/altrace-ai/rashomon/releases/download/v1.3.0/rashomon_1.3.0_linux_arm64.tar.gz"
-      sha256 "4d561f9fc1ff60c9b6f31dc1b553cec7007d36bb6caba25dca1c033067af649d"
+      url "https://github.com/altrace-ai/rashomon/releases/download/v2.0.0/rashomon_2.0.0_linux_arm64.tar.gz"
+      sha256 "ae4bcef369c3ace4e72df4b83faef424a7e3ea60932eecd0dcf1d84a421e8621"
     end
     on_intel do
-      url "https://github.com/altrace-ai/rashomon/releases/download/v1.3.0/rashomon_1.3.0_linux_amd64.tar.gz"
-      sha256 "120d4a9863ee18b4c8e2437c4029143bddb58bf00ca159139896e164c216c466"
+      url "https://github.com/altrace-ai/rashomon/releases/download/v2.0.0/rashomon_2.0.0_linux_amd64.tar.gz"
+      sha256 "2532cb5b88b3673826aae7f506f9022ab744d8931851c6e9aead24880e1e4970"
     end
   end
 
