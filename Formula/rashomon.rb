@@ -3,28 +3,28 @@
 class Rashomon < Formula
   desc "Zero-network 9-lang blast-radius graph, AutoSteer & Zero-Day Harness X-Ray"
   homepage "https://github.com/altrace-ai/rashomon"
-  version "2.1.0"
+  version "2.1.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/altrace-ai/rashomon/releases/download/v2.1.0/rashomon_2.1.0_darwin_arm64.tar.gz"
-      sha256 "f8c740fd04ef9cfc2fb4237b4dbaf443744814f06b0a9d17215560c304e78c54"
+      url "https://github.com/altrace-ai/rashomon/releases/download/v2.1.1/rashomon_2.1.1_darwin_arm64.tar.gz"
+      sha256 "8177587f944f215234c2c223026099c0b9d5f504021e076d997725cdae5e47d0"
     end
     on_intel do
-      url "https://github.com/altrace-ai/rashomon/releases/download/v2.1.0/rashomon_2.1.0_darwin_amd64.tar.gz"
-      sha256 "dc8c00a8aeec20976b27518f7d1df8024661290a104fed7daf30a80d9f92bb98"
+      url "https://github.com/altrace-ai/rashomon/releases/download/v2.1.1/rashomon_2.1.1_darwin_amd64.tar.gz"
+      sha256 "dca019c85e8bb0a4cb8bf28654c3cab4a54ba76ebc6a2dee5919f77d116ed25b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/altrace-ai/rashomon/releases/download/v2.1.0/rashomon_2.1.0_linux_arm64.tar.gz"
-      sha256 "983ce4e76369585bb66c4d1a12b6bb473cb5a0d69b4ab3e3078a70e4d45f0456"
+      url "https://github.com/altrace-ai/rashomon/releases/download/v2.1.1/rashomon_2.1.1_linux_arm64.tar.gz"
+      sha256 "34cca3919728e589c6b48087ac838584739bdfeacaada3c2d3e2177b162b7be6"
     end
     on_intel do
-      url "https://github.com/altrace-ai/rashomon/releases/download/v2.1.0/rashomon_2.1.0_linux_amd64.tar.gz"
-      sha256 "a2280ca31895c90ac394bd6536394622d9c2a2fa9697ad966d4e5c9149e3a480"
+      url "https://github.com/altrace-ai/rashomon/releases/download/v2.1.1/rashomon_2.1.1_linux_amd64.tar.gz"
+      sha256 "a8db35cdb1a04f65b50d24cf63bdb32e746c7e9b177f6071c5eef529f74dca6f"
     end
   end
 
