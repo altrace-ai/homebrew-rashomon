@@ -1,30 +1,30 @@
 # Written by scripts/publish-homebrew-formula.sh in altrace-ai/rashomon at each
 # stable release. An edit made here is overwritten by the next one.
 class Rashomon < Formula
-  desc "Records what a coding agent ran and checks its claims against the record"
+  desc "Zero-network 9-lang blast-radius graph, AutoSteer & Zero-Day Harness X-Ray"
   homepage "https://github.com/altrace-ai/rashomon"
-  version "2.0.0"
+  version "2.1.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/altrace-ai/rashomon/releases/download/v2.0.0/rashomon_2.0.0_darwin_arm64.tar.gz"
-      sha256 "5438479b6e3fbaef2dd492f56efd8d0c792b9811ee4dc248456e5902ad5f139d"
+      url "https://github.com/altrace-ai/rashomon/releases/download/v2.1.0/rashomon_2.1.0_darwin_arm64.tar.gz"
+      sha256 "f8c740fd04ef9cfc2fb4237b4dbaf443744814f06b0a9d17215560c304e78c54"
     end
     on_intel do
-      url "https://github.com/altrace-ai/rashomon/releases/download/v2.0.0/rashomon_2.0.0_darwin_amd64.tar.gz"
-      sha256 "333465fccda08b3c452ea445fd90b7f5539c2b5704e5cf7ba042798bad5a4946"
+      url "https://github.com/altrace-ai/rashomon/releases/download/v2.1.0/rashomon_2.1.0_darwin_amd64.tar.gz"
+      sha256 "dc8c00a8aeec20976b27518f7d1df8024661290a104fed7daf30a80d9f92bb98"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/altrace-ai/rashomon/releases/download/v2.0.0/rashomon_2.0.0_linux_arm64.tar.gz"
-      sha256 "ae4bcef369c3ace4e72df4b83faef424a7e3ea60932eecd0dcf1d84a421e8621"
+      url "https://github.com/altrace-ai/rashomon/releases/download/v2.1.0/rashomon_2.1.0_linux_arm64.tar.gz"
+      sha256 "983ce4e76369585bb66c4d1a12b6bb473cb5a0d69b4ab3e3078a70e4d45f0456"
     end
     on_intel do
-      url "https://github.com/altrace-ai/rashomon/releases/download/v2.0.0/rashomon_2.0.0_linux_amd64.tar.gz"
-      sha256 "2532cb5b88b3673826aae7f506f9022ab744d8931851c6e9aead24880e1e4970"
+      url "https://github.com/altrace-ai/rashomon/releases/download/v2.1.0/rashomon_2.1.0_linux_amd64.tar.gz"
+      sha256 "a2280ca31895c90ac394bd6536394622d9c2a2fa9697ad966d4e5c9149e3a480"
     end
   end
 
